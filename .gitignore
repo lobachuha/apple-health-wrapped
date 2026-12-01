@@ -1,0 +1,7 @@
+# Apple Health exports may contain sensitive personal data
+*.zip
+*.xml
+*.gpx
+*.cda
+node_modules/
+.DS_Store
